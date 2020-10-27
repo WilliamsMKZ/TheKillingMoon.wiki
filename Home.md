@@ -1,3 +1,5 @@
 Welcome to the TheKillingMoon !!
 
-(https://i.imgur.com/f5cTmAC.jpg)
+The Best Horror Game !!!
+
+![](https://i.imgur.com/f5cTmAC.jpg)
